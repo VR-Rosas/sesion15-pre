@@ -1,0 +1,65 @@
+/* VARIABLES */
+@mainColor: #c5a572;   // dorado elegante
+@darkColor: #111;
+@lightColor: #f5f5f5;
+@fontMain: "Georgia", serif;
+
+/* MIXIN para sombras */
+.shadow(@level: 10px) {
+    box-shadow: 0 0 @level rgba(0,0,0,0.25);
+}
+
+/* ESTILOS GENERALES */
+body {
+    margin: 0;
+    background: @darkColor;
+    color: @lightColor;
+    font-family: @fontMain;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(to bottom, @darkColor, @mainColor);
+
+    h1 {
+        font-size: 3rem;
+        margin-bottom: 10px;
+    }
+
+    p {
+        font-size: 1.2rem;
+        opacity: .9;
+    }
+}
+
+/* PRODUCTOS */
+.products {
+    padding: 40px;
+    text-align: center;
+
+    h2 {
+        color: @mainColor;
+        margin-bottom: 40px;
+    }
+
+    .product-card {
+        background: @lightColor;
+        color: @darkColor;
+        width: 260px;
+        margin: 0 auto 40px auto;
+        padding: 20px;
+        border-radius: 10px;
+        .shadow(20px); // usando el mixin
+
+        img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        h3 {
+            margin-top: 15px;
+        }
+    }
+}
